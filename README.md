@@ -24,8 +24,8 @@ An end-to-end machine learning project: generate a **synthetic HR dataset**, exp
 
 ## Run locally
 ```bash
-git clone https://github.com/Okes2024/Employee-Attrition-Prediction-Using-HR-Data.git
-cd Employee-Attrition-Prediction-Using-HR-Data
+git clone https://github.com/Mohamed-Akrem-Ghodhbeni/Employee-Attrition-Prediction.git
+cd Employee-Attrition-Prediction
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
@@ -51,4 +51,5 @@ Recall on the minority class (employees who leave) matters most in HR use cases,
 The data is synthetic and the attrition patterns are simulated. This project is for learning and demonstration, not for real HR decisions.
 
 ## 👤 Author
-Okes Imoni — GitHub: [Okes2024](https://github.com/Okes2024)
+Mohamed Akrem Ghodhbeni — GitHub: [MohamedAkrem11]
+(https://github.com/MohamedAkrem11)
