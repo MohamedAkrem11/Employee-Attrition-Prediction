@@ -2,7 +2,7 @@
 
 An end-to-end machine learning project: generate a **synthetic HR dataset**, explore it, train models to predict employee attrition, and serve predictions through an **interactive Streamlit web app**.
 
-🔗 **Live demo:** _add your Streamlit link here_
+🔗 **Live demo:** [Open the app](https://employee-attrition-prediction-n9wgeddlacfj3acpyy8a7v.streamlit.app/)
 
 ## Features
 - Synthetic HR dataset (1,500 employees, 19 features) — no real personal data
